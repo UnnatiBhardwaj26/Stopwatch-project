@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+body{
+    min-height: 100vh;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   background-image: url('bg1.jpg');
+    background-size: cover;
+
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    flex-direction: column;
+    gap: 20px;
+}
+.main{
+    height:150px ;
+    width: 300px;
+    font-size: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     background-image: url('clock.jpg');
+    background-size:cover;
+    background-position: center;
+    border-radius: 2rem;
+    color: white;
+    margin-bottom: 20px;
+
+    border: 8px solid #54b57b;
+    border-top: 8px solid #94c9a9;
+
+}
+.circle{
+    color: white;
+}
+.buttons{
+    box-sizing: border-box;
+    display: flex;
+    border: border-box;
+    gap: 15px; 
+
+}
+.top{
+    font-size: 45px;
+    font-style: oblique;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-bottom: 30px;
+    color: #4EA699;
+    position: relative;
+
+}
+.slide-down{
+    opacity: 0 ;
+    transform: translateY(-100px);
+    animation: dropIn 1s ease-out forwards;
+    animation-delay: 0.2s;
+}
+@keyframes dropIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.laps{
+    font-size: 20px;
+    font-family: Arial;
+    width: 200px;
+    text-shadow: 1px 1px 2px black;
+    list-style: none ;
+    text-align: center;
+    display: none;
+    border-top: 2px solid white;
+    border-bottom: 2px solid white;
+    color:#bec3dd;
+}
+
+.start:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+    border:1.5px solid black ;
+    opacity: 0.5;
+
+}
+.stop:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+    border:1.5px solid black;
+    opacity: 0.5;
+
+}
+.reset:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+    border:1.5px solid black ;
+    opacity: 0.5;
+
+}
+.lap:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+    border:1.5px solid black ;
+    opacity: 0.5;   
+
+}
+.start,.stop,.reset,.lap{
+    padding: 5px 10px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: none;
+    background-color:#4EA699;
+    color: white;
+    box-shadow: 2px 2px 5px black;
+    transition: all 0.3s ease;
+}
+.top:hover{
+    transform: scale(0.9);
+    cursor: default;
+    opacity: 0.7;
+}
+.main:hover{
+    transform: scale(1.02);
+    cursor: default;
+    box-shadow: 0 0 15px black;
+}
+
+
+
